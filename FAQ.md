@@ -1,0 +1,1 @@
+The following guide documents workarounds to issues some users may experience during installation or running of the denkstrap. If you find that your error is not documented below, please open up an [issue](https://github.com/denkstrap/denkstrap/issues) and we will be pleased to discuss how it can be solved.
